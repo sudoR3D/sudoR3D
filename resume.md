@@ -1,7 +1,7 @@
 # Shourov Chakraborty
 
 Full Stack, Cloud & Systems Engineer  
-Dhaka, Bangladesh · cbshourov@gmail.com · +8801638688563 · [sudored.xyz](https://sudored.xyz) · [github.com/sudoR3D](https://github.com/sudoR3D) · [x.com/cb_shourov](https://x.com/cb_shourov)
+Dhaka, Bangladesh · cbshourov@gmail.com · +8801638688563 · [sudored.xyz](https://sudored.xyz) · [github.com/sudoR3D](https://github.com/sudoR3D)
 
 ## Summary
 
@@ -50,7 +50,6 @@ May 2026 – Present · Part-time remote
 - Built a TypeScript web application turning complex text into clear explanations (Cursor Users Community Bangladesh & Stripe Community Bangladesh hackathon, Aug 2026)
 
 **Open Source & WordPress Work** · [github.com/sudoR3D](https://github.com/sudoR3D)
-- **RedNotes** ([github.com/sudoR3D/RedNotes](https://github.com/sudoR3D/RedNotes)): Full-stack notes app built with React, TypeScript, Remix, Prisma, PostgreSQL, and Tailwind CSS
 - **Smooth Scroll to Anchor for WP** ([github.com/sudoR3D/Smooth-Scroll-to-Anchor-for-WP](https://github.com/sudoR3D/Smooth-Scroll-to-Anchor-for-WP)): Public WordPress plugin alongside custom WordPress client sites (block editor, Elementor, custom themes)
 - **Case Studies & Templates:** Public engineering write-ups ([github.com/sudoR3D/Case-Studies](https://github.com/sudoR3D/Case-Studies)) and WHMCS template ([github.com/sudoR3D/snbdhost-whmcs-template](https://github.com/sudoR3D/snbdhost-whmcs-template))
 

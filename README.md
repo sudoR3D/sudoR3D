@@ -1,7 +1,6 @@
 ### Hi there 👋 I'm Shourov — aka **sudoRED**
 
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/sudoR3D)
-[![X](https://img.shields.io/badge/-211e1b?style=flat-square&logoColor=1DA1F2&labelColor=211e1b&logo=x)](https://x.com/cb_shourov)
 [![Gmail](https://img.shields.io/badge/-211e1b?style=flat-square&logoColor=D44638&labelColor=211e1b&logo=gmail)](mailto:cbshourov@gmail.com)
 
 Fullstack React Developer from Bangladesh 🇧🇩 who enjoys writing clean, simple code that plays nicely with web standards.
